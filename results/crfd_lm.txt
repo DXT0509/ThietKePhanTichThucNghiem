@@ -1,0 +1,36 @@
+
+Call:
+lm(formula = f1 ~ k * max_depth_label, data = crfd_results)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.023444 -0.004815 -0.000567  0.004456  0.037219 
+
+Coefficients:
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              0.037105   0.002914  12.732  < 2e-16 ***
+k5                      -0.005743   0.004121  -1.393   0.1673    
+k10                     -0.022937   0.004121  -5.565 3.29e-07 ***
+max_depth_label5         0.318332   0.004121  77.237  < 2e-16 ***
+max_depth_labelNone      0.752933   0.004121 182.684  < 2e-16 ***
+k5:max_depth_label5      0.017713   0.005829   3.039   0.0032 ** 
+k10:max_depth_label5     0.046936   0.005829   8.053 5.92e-12 ***
+k5:max_depth_labelNone   0.013349   0.005829   2.290   0.0246 *  
+k10:max_depth_labelNone  0.035308   0.005829   6.058 4.13e-08 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.009216 on 81 degrees of freedom
+Multiple R-squared:  0.9992,	Adjusted R-squared:  0.9992 
+F-statistic: 1.313e+04 on 8 and 81 DF,  p-value: < 2.2e-16
+
+Analysis of Variance Table
+
+Response: f1
+                  Df Sum Sq Mean Sq    F value    Pr(>F)    
+k                  2 0.0004  0.0002     2.4326    0.0942 .  
+max_depth_label    2 8.9139  4.4569 52475.4727 < 2.2e-16 ***
+k:max_depth_label  4 0.0061  0.0015    17.9382 1.392e-10 ***
+Residuals         81 0.0069  0.0001                         
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

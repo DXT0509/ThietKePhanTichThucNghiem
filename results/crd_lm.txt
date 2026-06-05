@@ -1,0 +1,28 @@
+
+Call:
+lm(formula = f1 ~ k, data = crd_results)
+
+Residuals:
+       Min         1Q     Median         3Q        Max 
+-0.0089707 -0.0029308  0.0003641  0.0032375  0.0077462 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 0.790038   0.001323 597.164  < 2e-16 ***
+k5          0.007605   0.001871   4.065 0.000373 ***
+k10         0.012371   0.001871   6.612 4.29e-07 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.004184 on 27 degrees of freedom
+Multiple R-squared:  0.6223,	Adjusted R-squared:  0.5943 
+F-statistic: 22.24 on 2 and 27 DF,  p-value: 1.956e-06
+
+Analysis of Variance Table
+
+Response: f1
+          Df     Sum Sq    Mean Sq F value    Pr(>F)    
+k          2 0.00077863 0.00038932  22.243 1.956e-06 ***
+Residuals 27 0.00047258 0.00001750                      
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
